@@ -4,7 +4,7 @@ This project recovers a clean image from a blurred and partially corrupted obser
 The approach is designed to be **robust to sparse outliers** in the measurements.
 
 **Authors:** Mbaku Louisa Tezah
-**Date:** December 2026 
+**Date:** June, 2025
 **Report:** See `Report.pdf` for full derivations and experiments. :contentReference[oaicite:0]{index=0}
 
 ---
